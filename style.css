@@ -1,43 +1,52 @@
-*{
-    padding: 0%;
-    margin: 0%;
-    box-sizing: border-box;
-}
-html,body{
+#top{
     width: 100%;
-    height: 100%;
-}
-@font-face {
-    font-family: 'MyFont';
-    src: url("./Family-mL6Kv.otf");
-}
-div{
-    background-color: rgb(75, 143, 203);
-    color: rgb(46, 120, 113);
-    width: 100%;
-    height: 200px;
-    font-size: 50px;
+    height: 120px;
+    background-color: rgb(24, 113, 208);
     text-align: center;
-    font-family: MyFont;
-    font-weight: 100;
+    color: white;
+}
+h1{
+    text-transform: uppercase;
+    text-align: center;
+}
+h3{
+    padding-top: 0px;
+    font-style: italic;
     text-transform: capitalize;
 }
-#u{
-    font-family: 'Courier New', Courier, monospace;
-    background: #c15858;
-    color: rgb(40, 132, 212);
-    font-weight:10;
-    text-align: center;
-    font-style: italic;
-    font-size: 100;
+.fdiv{
+    margin-top: 20px;
+    width: 75%;
+    background-color: aqua;
+    height: 200px;
+    margin-left: 12%;
+}
+.large{
+    margin-top: 20px;
+    width: 75%;
+    background-color: aqua;
+    height: 400px;
+    margin-left: 12%;
     
 }
-#u2{
-    font-family: 'Lucida Console', 'Courier New', monospace;
-    background: rgb(190, 164, 164);
-    color: rgb(255, 255, 255);
-    text-shadow: rgb(19, 63, 100);
+.large1{
+    margin-top: 20px;
+    width: 75%;
+    background-color: aqua;
+    height: 500px;
+    margin-left: 12%;
+    
+}
+.small{
+    margin-top: 20px;
+    height: 90px;
+    width: 70%;
+    background: #e4dada;
+    margin-left: 15%;
     text-align: center;
-    font-style: oblique;
-    font-size: 100;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
 }
